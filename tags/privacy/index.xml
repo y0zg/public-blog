@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>privacy on Oleksandr Kulbida</title>
+    <link>https://okulbida.com/tags/privacy/</link>
+    <description>Recent content in privacy on Oleksandr Kulbida</description>
+    <image>
+      <url>https://okulbida.com/images/logo.png</url>
+      <link>https://okulbida.com/images/logo.png</link>
+    </image>
+    <generator>Hugo -- gohugo.io</generator>
+    <lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0200</lastBuildDate><atom:link href="https://okulbida.com/tags/privacy/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Browser fingerprinting: why clearing cookies and turning on a VPN isn&#39;t enough</title>
+      <link>https://okulbida.com/posts/browser-fingerprinting-vpn-doesnt-help/</link>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0200</pubDate>
+      
+      <guid>https://okulbida.com/posts/browser-fingerprinting-vpn-doesnt-help/</guid>
+      <description>The short version What your browser gives away before any JavaScript runs Build a fingerprint in 40 lines Detecting fonts without asking Why a VPN doesn&amp;rsquo;t help much Counting bits: how many traits it takes Fingerprints are not only for ads How to actually defend against it Summary   Most people have a mental model of web tracking that goes something like this: sites drop cookies, cookies follow you around, so you clear cookies (or use incognito) and add a VPN to hide your IP.</description>
+    </item>
+    
+  </channel>
+</rss>
