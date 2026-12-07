@@ -123,6 +123,20 @@ if (!doNotTrack) {
 </header>
 
 <article class="post-entry tag-entry"> 
+<figure class="entry-cover"><img loading="lazy" src="https://okulbida.com/images/terraform-provider-freeze.png" alt="Terraform providers coming only from a locked local snapshot, with the public registry blocked">
+</figure>
+  <header class="entry-header">
+    <h2>Stolen HashiCorp release keys: how I keep running Terraform safely</h2>
+  </header>
+  <section class="entry-content">
+    <p>On 5 December 2026, attackers used two HashiCorp bot accounts to push CI workflows into a dozen hashicorp/* GitHub repositories, including the AWS, Google, and Azure Terraform providers. Aikido’s write-up lists what was likely taken: the HashiCorp release signing keys, the signing service credentials, and a Terraform Registry sync token.
+When I wrote this, nothing malicious had been published. The risk is the next release. Someone holding those keys can build a provider that passes Terraform’s signature check, and terraform init would install it without complaint....</p>
+  </section>
+  <footer class="entry-footer">December 7, 2026&nbsp;·&nbsp;5 min&nbsp;·&nbsp;Oleksandr Kulbida</footer>
+  <a class="entry-link" aria-label="post link to Stolen HashiCorp release keys: how I keep running Terraform safely" href="https://okulbida.com/posts/terraform-hashicorp-release-keys-provider-freeze/"></a>
+</article>
+
+<article class="post-entry tag-entry"> 
   <header class="entry-header">
     <h2>Browser fingerprinting: why clearing cookies and turning on a VPN isn&#39;t enough</h2>
   </header>
@@ -228,18 +242,6 @@ The API surface itself tells a tighter story than the enhancement count does. I 
   </section>
   <footer class="entry-footer">May 15, 2026&nbsp;·&nbsp;7 min&nbsp;·&nbsp;Oleksandr Kulbida</footer>
   <a class="entry-link" aria-label="post link to Supply Chain Attacks in 2026: How to Harden Your Pipeline" href="https://okulbida.com/posts/axios-npm-supply-chain-min-release-age/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2>urllib3 2.4.0 &#43; Python 3.13 breaks SSL against Kubernetes: what you need to know</h2>
-  </header>
-  <section class="entry-content">
-    <p>Bumped to Python 3.13 and suddenly your Kubernetes automation stopped working? Here’s the error you’re probably seeing:
-1 2 3 4 5  urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host=&#39;xxxx.gr7.us-east-1.eks.amazonaws.com&#39;, port=443): Max retries exceeded with url: /version/ (Caused by SSLError(SSLCertVerificationError(1, &#39;[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Missing Authority Key Identifier (_ssl.c:1028)&#39;)))   Nothing changed on the cluster side. The problem is on your machine — specifically the combination of Python 3.13 and urllib3 2.4.0. Tracked in kubernetes-client/python#2394....</p>
-  </section>
-  <footer class="entry-footer">April 29, 2026&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Oleksandr Kulbida</footer>
-  <a class="entry-link" aria-label="post link to urllib3 2.4.0 &#43; Python 3.13 breaks SSL against Kubernetes: what you need to know" href="https://okulbida.com/posts/eks-python-urllib3-ssl-certificate-verify-failed/"></a>
 </article>
 <footer class="page-footer">
   <nav class="pagination">

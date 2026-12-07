@@ -9,7 +9,17 @@
       <link>https://okulbida.com/images/logo.png</link>
     </image>
     <generator>Hugo -- gohugo.io</generator>
-    <lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0200</lastBuildDate><atom:link href="https://okulbida.com/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 07 Dec 2026 21:00:00 +0200</lastBuildDate><atom:link href="https://okulbida.com/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Stolen HashiCorp release keys: how I keep running Terraform safely</title>
+      <link>https://okulbida.com/posts/terraform-hashicorp-release-keys-provider-freeze/</link>
+      <pubDate>Mon, 07 Dec 2026 21:00:00 +0200</pubDate>
+      
+      <guid>https://okulbida.com/posts/terraform-hashicorp-release-keys-provider-freeze/</guid>
+      <description>On 5 December 2026, attackers used two HashiCorp bot accounts to push CI workflows into a dozen hashicorp/* GitHub repositories, including the AWS, Google, and Azure Terraform providers. Aikido&amp;rsquo;s write-up lists what was likely taken: the HashiCorp release signing keys, the signing service credentials, and a Terraform Registry sync token.
+When I wrote this, nothing malicious had been published. The risk is the next release. Someone holding those keys can build a provider that passes Terraform&amp;rsquo;s signature check, and terraform init would install it without complaint.</description>
+    </item>
+    
     <item>
       <title>Browser fingerprinting: why clearing cookies and turning on a VPN isn&#39;t enough</title>
       <link>https://okulbida.com/posts/browser-fingerprinting-vpn-doesnt-help/</link>

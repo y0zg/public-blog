@@ -186,6 +186,20 @@ if (!doNotTrack) {
 </article>
 
 <article class="post-entry"> 
+<figure class="entry-cover"><img loading="lazy" src="https://okulbida.com/images/terraform-provider-freeze.png" alt="Terraform providers coming only from a locked local snapshot, with the public registry blocked">
+</figure>
+  <header class="entry-header">
+    <h2>Stolen HashiCorp release keys: how I keep running Terraform safely</h2>
+  </header>
+  <section class="entry-content">
+    <p>On 5 December 2026, attackers used two HashiCorp bot accounts to push CI workflows into a dozen hashicorp/* GitHub repositories, including the AWS, Google, and Azure Terraform providers. Aikido’s write-up lists what was likely taken: the HashiCorp release signing keys, the signing service credentials, and a Terraform Registry sync token.
+When I wrote this, nothing malicious had been published. The risk is the next release. Someone holding those keys can build a provider that passes Terraform’s signature check, and terraform init would install it without complaint....</p>
+  </section>
+  <footer class="entry-footer">December 7, 2026&nbsp;·&nbsp;5 min&nbsp;·&nbsp;Oleksandr Kulbida</footer>
+  <a class="entry-link" aria-label="post link to Stolen HashiCorp release keys: how I keep running Terraform safely" href="https://okulbida.com/posts/terraform-hashicorp-release-keys-provider-freeze/"></a>
+</article>
+
+<article class="post-entry"> 
   <header class="entry-header">
     <h2>Browser fingerprinting: why clearing cookies and turning on a VPN isn&#39;t enough</h2>
   </header>
@@ -293,19 +307,6 @@ A Dockerfile tells you what’s inside the image. A Kit also says what the image
   </section>
   <footer class="entry-footer">October 2, 2026&nbsp;·&nbsp;8 min&nbsp;·&nbsp;Oleksandr Kulbida</footer>
   <a class="entry-link" aria-label="post link to Docker Sandbox Kits: a Dockerfile for what your agent is allowed to touch" href="https://okulbida.com/posts/docker-sandbox-kit-spec/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2>systemd-report: a new systemd subsystem and lower-level alternative to node_exporter</h2>
-  </header>
-  <section class="entry-content">
-    <p>systemd has a new tool called systemd-report. It gathers facts and metrics about a machine, writes them into one timestamped JSON document, optionally signs it, and can upload it to a server you choose.
-This is for people running fleets of servers. If you have one laptop, you’ll probably never touch it.
-What goes into a report There are two kinds of data. The first is stuff that barely changes, which systemd calls “facts”:...</p>
-  </section>
-  <footer class="entry-footer">September 29, 2026&nbsp;·&nbsp;4 min&nbsp;·&nbsp;Oleksandr Kulbida</footer>
-  <a class="entry-link" aria-label="post link to systemd-report: a new systemd subsystem and lower-level alternative to node_exporter" href="https://okulbida.com/posts/systemd-report-fleet-reporting/"></a>
 </article>
 <footer class="page-footer">
   <nav class="pagination">

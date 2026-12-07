@@ -9,7 +9,43 @@
       <link>https://okulbida.com/images/logo.png</link>
     </image>
     <generator>Hugo -- gohugo.io</generator>
-    <lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0200</lastBuildDate><atom:link href="https://okulbida.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 07 Dec 2026 21:00:00 +0200</lastBuildDate><atom:link href="https://okulbida.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>iac</title>
+      <link>https://okulbida.com/tags/iac/</link>
+      <pubDate>Mon, 07 Dec 2026 21:00:00 +0200</pubDate>
+      
+      <guid>https://okulbida.com/tags/iac/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>security</title>
+      <link>https://okulbida.com/tags/security/</link>
+      <pubDate>Mon, 07 Dec 2026 21:00:00 +0200</pubDate>
+      
+      <guid>https://okulbida.com/tags/security/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>supply-chain</title>
+      <link>https://okulbida.com/tags/supply-chain/</link>
+      <pubDate>Mon, 07 Dec 2026 21:00:00 +0200</pubDate>
+      
+      <guid>https://okulbida.com/tags/supply-chain/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>terraform</title>
+      <link>https://okulbida.com/tags/terraform/</link>
+      <pubDate>Mon, 07 Dec 2026 21:00:00 +0200</pubDate>
+      
+      <guid>https://okulbida.com/tags/terraform/</guid>
+      <description></description>
+    </item>
+    
     <item>
       <title>browser</title>
       <link>https://okulbida.com/tags/browser/</link>
@@ -43,15 +79,6 @@
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0200</pubDate>
       
       <guid>https://okulbida.com/tags/privacy/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>security</title>
-      <link>https://okulbida.com/tags/security/</link>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0200</pubDate>
-      
-      <guid>https://okulbida.com/tags/security/</guid>
       <description></description>
     </item>
     
@@ -425,24 +452,6 @@
     </item>
     
     <item>
-      <title>supply-chain</title>
-      <link>https://okulbida.com/tags/supply-chain/</link>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0300</pubDate>
-      
-      <guid>https://okulbida.com/tags/supply-chain/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>iac</title>
-      <link>https://okulbida.com/tags/iac/</link>
-      <pubDate>Fri, 07 Aug 2026 00:00:00 +0300</pubDate>
-      
-      <guid>https://okulbida.com/tags/iac/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>infrastructure</title>
       <link>https://okulbida.com/tags/infrastructure/</link>
       <pubDate>Fri, 07 Aug 2026 00:00:00 +0300</pubDate>
@@ -457,15 +466,6 @@
       <pubDate>Fri, 07 Aug 2026 00:00:00 +0300</pubDate>
       
       <guid>https://okulbida.com/tags/opentofu/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>terraform</title>
-      <link>https://okulbida.com/tags/terraform/</link>
-      <pubDate>Fri, 07 Aug 2026 00:00:00 +0300</pubDate>
-      
-      <guid>https://okulbida.com/tags/terraform/</guid>
       <description></description>
     </item>
     
