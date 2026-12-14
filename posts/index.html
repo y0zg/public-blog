@@ -138,6 +138,20 @@ if (!doNotTrack) {
 </header>
 
 <article class="post-entry"> 
+<figure class="entry-cover"><img loading="lazy" src="https://okulbida.com/images/celery-vs-airflow.png" alt="A web app sending many small tasks through a queue to Celery workers, next to a daily Airflow pipeline of dependent steps from extract to report">
+</figure>
+  <header class="entry-header">
+    <h2>Celery or Airflow: a task queue is not a workflow scheduler</h2>
+  </header>
+  <section class="entry-content">
+    <p>Every Python team that grows past one service ends up having this argument. Someone needs a job to run in the background, and somebody else says “we already have Airflow, just make it a DAG”. Or the opposite: the nightly data export lives in a Celery chain with twelve steps, and nobody can tell you which step failed last Tuesday.
+Both tools run Python code outside the web request, so they look interchangeable....</p>
+  </section>
+  <footer class="entry-footer">December 14, 2026&nbsp;·&nbsp;11 min&nbsp;·&nbsp;Oleksandr Kulbida</footer>
+  <a class="entry-link" aria-label="post link to Celery or Airflow: a task queue is not a workflow scheduler" href="https://okulbida.com/posts/celery-vs-airflow-when-to-use-which/"></a>
+</article>
+
+<article class="post-entry"> 
 <figure class="entry-cover"><img loading="lazy" src="https://okulbida.com/images/terraform-provider-freeze.png" alt="Terraform providers coming only from a locked local snapshot, with the public registry blocked">
 </figure>
   <header class="entry-header">
@@ -253,18 +267,6 @@ A while ago I came across a list of short “commands” that change what the an
   </section>
   <footer class="entry-footer">October 3, 2026&nbsp;·&nbsp;10 min&nbsp;·&nbsp;Oleksandr Kulbida</footer>
   <a class="entry-link" aria-label="post link to 50 ChatGPT &#34;commands&#34; for learning faster from books, articles and lectures" href="https://okulbida.com/posts/chatgpt-study-commands-learn-faster/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2>Docker Sandbox Kits: a Dockerfile for what your agent is allowed to touch</h2>
-  </header>
-  <section class="entry-content">
-    <p>Docker published the Sandbox Kit Specification, an open format for packaging an environment for an AI agent together with a list of what that environment needs from the outside world.
-A Dockerfile tells you what’s inside the image. A Kit also says what the image will want from outside: network destinations, credentials, volumes, tools, and context for the agent. The Kit doesn’t grant any of it, though. It asks. The runtime decides what to give and enforces the limits....</p>
-  </section>
-  <footer class="entry-footer">October 2, 2026&nbsp;·&nbsp;8 min&nbsp;·&nbsp;Oleksandr Kulbida</footer>
-  <a class="entry-link" aria-label="post link to Docker Sandbox Kits: a Dockerfile for what your agent is allowed to touch" href="https://okulbida.com/posts/docker-sandbox-kit-spec/"></a>
 </article>
 <footer class="page-footer">
   <nav class="pagination">

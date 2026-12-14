@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>celery on Oleksandr Kulbida</title>
+    <link>https://okulbida.com/tags/celery/</link>
+    <description>Recent content in celery on Oleksandr Kulbida</description>
+    <image>
+      <url>https://okulbida.com/images/logo.png</url>
+      <link>https://okulbida.com/images/logo.png</link>
+    </image>
+    <generator>Hugo -- gohugo.io</generator>
+    <lastBuildDate>Mon, 14 Dec 2026 21:00:00 +0200</lastBuildDate><atom:link href="https://okulbida.com/tags/celery/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Celery or Airflow: a task queue is not a workflow scheduler</title>
+      <link>https://okulbida.com/posts/celery-vs-airflow-when-to-use-which/</link>
+      <pubDate>Mon, 14 Dec 2026 21:00:00 +0200</pubDate>
+      
+      <guid>https://okulbida.com/posts/celery-vs-airflow-when-to-use-which/</guid>
+      <description>Every Python team that grows past one service ends up having this argument. Someone needs a job to run in the background, and somebody else says &amp;ldquo;we already have Airflow, just make it a DAG&amp;rdquo;. Or the opposite: the nightly data export lives in a Celery chain with twelve steps, and nobody can tell you which step failed last Tuesday.
+Both tools run Python code outside the web request, so they look interchangeable.</description>
+    </item>
+    
+  </channel>
+</rss>
